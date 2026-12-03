@@ -1,0 +1,429 @@
+{
+  "tool": "built-in image_gen",
+  "format": "16:9",
+  "sheets": [
+    {
+      "file": "day-0-landscape-0-0-v9.png",
+      "day": 0,
+      "start": 0,
+      "count": 4,
+      "grid": [
+        2,
+        2
+      ],
+      "prompt": "Use case: illustration-story. New landscape storyboard contact sheet for a family reunion film. Match reference ONLY for drawing style: monochrome ink outlines and soft gray pencil washes, simplified faceless Asian family, grandmother with white bun, parents and children, warm observational travel keepsake. Recompose from scratch for WIDE 16:9 film. Exactly TWO columns and 2 equal rows; 4 equal rectangular panels in row-major reading order. Every panel precisely landscape 16:9. Overall canvas aspect 32:18. Thin straight dividers at x=50% and equal row boundaries; no gutters, margins, labels, text, numerals or inset panels. Wide horizontal compositions with complete subjects, breathing room on both sides and level horizons. Use December coats outside, yukata at the ryokan. Main faces near centre when practical, but spread the large family group across width. Do not replicate the reference's portrait grid. No filming equipment unless explicitly the subject. Present/no-camera scenes illustrate the experience without a person filming. No Fuji at Shirahama, Ito coast, or Atami. Only show Fuji where a scene explicitly requests it.\nDay 0: Night Flight — Last to Leave. 16:9 · Keep this departure intimate. Let the short suitcase line run across the frame toward the family; one face at the gate or in the cabin, kept in the middle third.\nPANEL 1: After the last class — school bag down, suitcase up. Your daughter home from school on Friday: uniform, school bag on the floor, suitcase by the door. The trip starts after the last bell, and this opens Act I.\nPANEL 2: The family chat — the others already in Japan. Phone screen on Friday afternoon as photos arrive from Narita: the main group landing, the Mystays lobby, a dinner without you. Ask them beforehand to film their own take-off and arrival on a phone, so they are in Act I too.\nPANEL 3: Suvarnabhumi check-in at night — a short line of suitcases. Only the night-flight group and their bags. Hold one wide. Small on purpose: on D6 the hotel lobby fills with 30+ suitcases, and the film comes back to this frame. Composition: Bags in a line across the frame, the household behind them. Hold wide; this is the frame D6 answers.\nPANEL 4: The headcount — a short one. The recurring motif of the film starts small: only the night-flight group. Film the lips and the pointing finger. The full count waits for Narita on the 5th.\nOne coherent view per panel; don't combine close-up hands and group photo: for four generations choose the whole group portrait. For individual kids portrait show exactly ONE child alone. Do not add mountain scenery to coastal scenes.\nCRITICAL D0 EXCEPTION: grandmother and extended relatives are ALREADY in Japan. Depict ONLY father, mother and their two children at Bangkok check-in and headcount. NO elderly person in panels 1, 3, 4. Panel 4 is close detail of father's counting finger and mouth, with only household blurred behind.",
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-faf44e72-db57-46b2-b611-c20866a8e4d6.png",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "day-0-landscape-0-4-v9.png",
+      "day": 0,
+      "start": 4,
+      "count": 4,
+      "grid": [
+        2,
+        2
+      ],
+      "prompt": "Use case: illustration-story. New landscape storyboard contact sheet for a family reunion film. Match reference ONLY for drawing style: monochrome ink outlines and soft gray pencil washes, simplified faceless Asian family, grandmother with white bun, parents and children, warm observational travel keepsake. Recompose from scratch for WIDE 16:9 film. Exactly TWO columns and 2 equal rows; 4 equal rectangular panels in row-major reading order. Every panel precisely landscape 16:9. Overall canvas aspect 32:18. Thin straight dividers at x=50% and equal row boundaries; no gutters, margins, labels, text, numerals or inset panels. Wide horizontal compositions with complete subjects, breathing room on both sides and level horizons. Use December coats outside, yukata at the ryokan. Main faces near centre when practical, but spread the large family group across width. Do not replicate the reference's portrait grid. No filming equipment unless explicitly the subject. Present/no-camera scenes illustrate the experience without a person filming. No Fuji at Shirahama, Ito coast, or Atami. Only show Fuji where a scene explicitly requests it.\nDay 0: Night Flight — Last to Leave. 16:9 · Keep this departure intimate. Let the short suitcase line run across the frame toward the family; one face at the gate or in the cabin, kept in the middle third.\nPANEL 1: Kids at the gate window, faces close to the glass. Plane outside, kids in pyjamas. Don’t call them — wait for them to point.\nPANEL 2: Night take-off — Bangkok lights falling away. Phone flat against the window. 20 seconds is enough.\nPANEL 3: Asleep in the cabin. Quiet, low, no flash. Your daughter asleep after a full school week: the tired, honest end of the first night.\nPANEL 4: Dawn approach into Narita. Landing 06:20 is just before sunrise in early December: a deep-blue sky turning pink over the Chiba fields. If Fuji shows on the horizon — free bonus shot.\nOne coherent view per panel; don't combine close-up hands and group photo: for four generations choose the whole group portrait. For individual kids portrait show exactly ONE child alone. Do not add mountain scenery to coastal scenes.\nCRITICAL: D0 night flight has ONLY parents and their two children. No grandma or extended family. Sleeping child must be in AIRPLANE cabin, not coach.",
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-7fd2a23f-9509-4646-90c1-ec3d68bc3406.png",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "day-1-landscape-0-0-v9.png",
+      "day": 1,
+      "start": 0,
+      "count": 6,
+      "grid": [
+        2,
+        3
+      ],
+      "prompt": "Use case: illustration-story. New landscape storyboard contact sheet for a family reunion film. Match reference ONLY for drawing style: monochrome ink outlines and soft gray pencil washes, simplified faceless Asian family, grandmother with white bun, parents and children, warm observational travel keepsake. Recompose from scratch for WIDE 16:9 film. Exactly TWO columns and 3 equal rows; 6 equal rectangular panels in row-major reading order. Every panel precisely landscape 16:9. Overall canvas aspect 32:27. Thin straight dividers at x=50% and equal row boundaries; no gutters, margins, labels, text, numerals or inset panels. Wide horizontal compositions with complete subjects, breathing room on both sides and level horizons. Use December coats outside, yukata at the ryokan. Main faces near centre when practical, but spread the large family group across width. Do not replicate the reference's portrait grid. No filming equipment unless explicitly the subject. Present/no-camera scenes illustrate the experience without a person filming. No Fuji at Shirahama, Ito coast, or Atami. Only show Fuji where a scene explicitly requests it.\nDay 1: Narita → Atami Red Leaves → Mt Komuro → KAI Anjin. 16:9 · Use the width: the coach and luggage along the frame, maple canopy over grandma, the chairlift line crossing the hill. Keep faces in the middle third so the vertical cut still works.\nPANEL 1: The reunion — Narita arrivals, Saturday morning. You walk out of T1 arrivals after a night on the plane (out around 07:30), and the rest of the family is waiting — or you take the hotel shuttle and find them in the Mystays breakfast room. Either way, this is the first time the cousins see each other. Ask someone on their side to film you coming through the doors on a phone, while your Osmo films the kids spotting each other. Then everyone boards the coach together.\nPANEL 2: Headcount #2 — the first full count. Everyone together for the first time. Same finger, new country, a much longer count.\nPANEL 3: Luggage disappearing into the coach belly. Lock-off on the bus side as bag after bag goes in. Speed it up in post.\nPANEL 4: Coach window — the city falls away. Insta360 on a side window from Narita onward. On a clear morning Fuji may show on the right past Atsugi — a free early glimpse; the big reveal is planned for D3. Composition: Child’s shoulder in the near corner, the window filling the rest. If Fuji appears, keep it near the centre and the horizon level.\nPANEL 5: Ebina SA — vending machines, warm drinks, small hands. Osmo close. Kids choosing hot cans from the machine, steam from a cup. Ebina is the usual Tomei rest stop on the way to Atami.\nPANEL 6: Momiji canopy — backlit red, grandma walking under. Atami Baien, late morning. Shoot toward the sun through the leaves, Noctilux wide open. The garden is on a slope: let grandma choose how far up she walks. Composition: Grandma in the centre third, the canopy across the top and both sides.\nOne coherent view per panel; don't combine close-up hands and group photo: for four generations choose the whole group portrait. For individual kids portrait show exactly ONE child alone. Do not add mountain scenery to coastal scenes.",
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-bd42e96a-6d8b-424c-80dd-cd3ec789f635.png",
+      "size": [
+        1366,
+        1151
+      ]
+    },
+    {
+      "file": "day-1-landscape-0-6-v9.png",
+      "day": 1,
+      "start": 6,
+      "count": 6,
+      "grid": [
+        2,
+        3
+      ],
+      "prompt": "Use case: illustration-story. New landscape storyboard contact sheet for a family reunion film. Match reference ONLY for drawing style: monochrome ink outlines and soft gray pencil washes, simplified faceless Asian family, grandmother with white bun, parents and children, warm observational travel keepsake. Recompose from scratch for WIDE 16:9 film. Exactly TWO columns and 3 equal rows; 6 equal rectangular panels in row-major reading order. Every panel precisely landscape 16:9. Overall canvas aspect 32:27. Thin straight dividers at x=50% and equal row boundaries; no gutters, margins, labels, text, numerals or inset panels. Wide horizontal compositions with complete subjects, breathing room on both sides and level horizons. Use December coats outside, yukata at the ryokan. Main faces near centre when practical, but spread the large family group across width. Do not replicate the reference's portrait grid. No filming equipment unless explicitly the subject. Present/no-camera scenes illustrate the experience without a person filming. No Fuji at Shirahama, Ito coast, or Atami. Only show Fuji where a scene explicitly requests it.\nDay 1: Narita → Atami Red Leaves → Mt Komuro → KAI Anjin. 16:9 · Use the width: the coach and luggage along the frame, maple canopy over grandma, the chairlift line crossing the hill. Keep faces in the middle third so the vertical cut still works.\nPANEL 1: The stream through Atami Baien — small bridges under red leaves. 90mm from the bank so the family crossing a little bridge sits inside layers of red and yellow. Kids leaning over the rail to look at the water.\nPANEL 2: A single red leaf in a child’s palm. Noctilux close (70cm minimum — or Osmo if closer). The visual rhyme for the whole momiji sequence.\nPANEL 3: Atami Baien stream — 60 seconds still. Running water, footsteps on gravel, leaves underfoot. This track can carry the whole momiji sequence.\nPANEL 4: Mt Komuro chairlift rising up the hill. 35mm from below as the chairs climb. Aim to arrive by 14:30 — the lift closes around 16:00 and stops in strong wind.\nPANEL 5: Insta360 on the chairlift — invisible-stick shot. Lanyard on your wrist — anything dropped is gone. Reframe in post.\nPANEL 6: MISORA ridge walk — the sea from the summit. Osmo walk-with along the deck: Sagami Bay and Oshima island below, Fuji to the north on a clear day. The family as a line of small figures against the sky. Composition: Family as small figures along the deck; the sea and Oshima island across the width.\nOne coherent view per panel; don't combine close-up hands and group photo: for four generations choose the whole group portrait. For individual kids portrait show exactly ONE child alone. Do not add mountain scenery to coastal scenes.",
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-8752de8e-c757-47d1-87b5-4bd6b88f3040.png",
+      "size": [
+        1366,
+        1151
+      ]
+    },
+    {
+      "file": "day-1-landscape-2-12-v9.png",
+      "day": 1,
+      "start": 12,
+      "count": 4,
+      "grid": [
+        2,
+        2
+      ],
+      "prompt": "Use case: illustration-story. New landscape storyboard contact sheet for a family reunion film. Match reference ONLY for drawing style: monochrome ink outlines and soft gray pencil washes, simplified faceless Asian family, grandmother with white bun, parents and children, warm observational travel keepsake. Recompose from scratch for WIDE 16:9 film. Exactly TWO columns and 2 equal rows; 4 equal rectangular panels in row-major reading order. Every panel precisely landscape 16:9. Overall canvas aspect 32:18. Thin straight dividers at x=50% and equal row boundaries; no gutters, margins, labels, text, numerals or inset panels. Wide horizontal compositions with complete subjects, breathing room on both sides and level horizons. Use December coats outside, yukata at the ryokan. Main faces near centre when practical, but spread the large family group across width. Do not replicate the reference's portrait grid. No filming equipment unless explicitly the subject. Present/no-camera scenes illustrate the experience without a person filming. No Fuji at Shirahama, Ito coast, or Atami. Only show Fuji where a scene explicitly requests it.\nDay 1: Narita → Atami Red Leaves → Mt Komuro → KAI Anjin. 16:9 · Use the width: the coach and luggage along the frame, maple canopy over grandma, the chairlift line crossing the hill. Keep faces in the middle third so the vertical cut still works.\nPANEL 1: KAI Anjin arrival at dusk — shoes lined at the entrance. The genkan full of 30+ pairs of shoes. One frame says \"the whole family is here\". KAI Anjin is about 15 minutes from Mt Komuro.\nPANEL 2: Yukata night — kids in the ryokan corridor. Low, from behind, one take. 25fps · 1/50.\nPANEL 3: First kaiseki dinner. One wide of the long table if you want. Then the camera goes in the bag.\nPANEL 4: Onsen — never. No cameras in or near the baths. Absolute rule — law, privacy, respect.\nOne coherent view per panel; don't combine close-up hands and group photo: for four generations choose the whole group portrait. For individual kids portrait show exactly ONE child alone. Do not add mountain scenery to coastal scenes.",
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-9f1122fe-1b1c-4f4f-9f61-fdfadf79923c.png",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "day-2-landscape-0-0-v9.png",
+      "day": 2,
+      "start": 0,
+      "count": 6,
+      "grid": [
+        2,
+        3
+      ],
+      "prompt": "Use case: illustration-story. New landscape storyboard contact sheet for a family reunion film. Match reference ONLY for drawing style: monochrome ink outlines and soft gray pencil washes, simplified faceless Asian family, grandmother with white bun, parents and children, warm observational travel keepsake. Recompose from scratch for WIDE 16:9 film. Exactly TWO columns and 3 equal rows; 6 equal rectangular panels in row-major reading order. Every panel precisely landscape 16:9. Overall canvas aspect 32:27. Thin straight dividers at x=50% and equal row boundaries; no gutters, margins, labels, text, numerals or inset panels. Wide horizontal compositions with complete subjects, breathing room on both sides and level horizons. Use December coats outside, yukata at the ryokan. Main faces near centre when practical, but spread the large family group across width. Do not replicate the reference's portrait grid. No filming equipment unless explicitly the subject. Present/no-camera scenes illustrate the experience without a person filming. No Fuji at Shirahama, Ito coast, or Atami. Only show Fuji where a scene explicitly requests it.\nDay 2: South Izu Coast — Seafood, White Sand, the Sea. 16:9 · The coast is a horizontal subject: sand, sea and the torii rock stretching across the frame. Spread the 30+ group in three or four rows; step back so nobody touches the edges.\nPANEL 1: Coast road reveal — the sea on the left all the way south. Insta360 on a left-side window down Route 135: cliffs, small harbours, the open Pacific. The transition from Act I to Act II.\nPANEL 2: Seafood lunch — kinmedai, grilled shellfish, first bites. Shimoda or another harbour town on the way. Osmo close on the grill or the red kinmedai, then the kids’ faces trying something new. Book the group table ahead: it is a Sunday at peak season.\nPANEL 3: Harbour-town walk — fishing boats, narrow streets. 35mm. Grandparents and kids walking together past the boats. One wide, one walk-with, then move on.\nPANEL 4: First five minutes on Shirahama. Don’t touch the camera. Take off your shoes, walk the sand next to grandma and look at the sea. This one is for memory.\nPANEL 5: Shirahama — white sand, the torii on the rock, surf. 90mm from along the beach to stack the torii rock against the surf. Tripod. Then a 35mm wide with the family along the waterline. Composition: Sand → surf → torii rock across the frame, the torii slightly off-centre. Family figures along the waterline.\nPANEL 6: Slow-motion surf on the rocks at the end of the beach. 4K 60fps, 90mm, ND filter. Hold 15 seconds — you will slow it down in the edit.\nOne coherent view per panel; don't combine close-up hands and group photo: for four generations choose the whole group portrait. For individual kids portrait show exactly ONE child alone. Do not add mountain scenery to coastal scenes.",
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-26e49bdc-8daf-448a-a89e-2304e57016d4.png",
+      "size": [
+        1366,
+        1152
+      ]
+    },
+    {
+      "file": "day-2-landscape-0-6-v9.png",
+      "day": 2,
+      "start": 6,
+      "count": 6,
+      "grid": [
+        2,
+        3
+      ],
+      "prompt": "Use case: illustration-story. New landscape storyboard contact sheet for a family reunion film. Match reference ONLY for drawing style: monochrome ink outlines and soft gray pencil washes, simplified faceless Asian family, grandmother with white bun, parents and children, warm observational travel keepsake. Recompose from scratch for WIDE 16:9 film. Exactly TWO columns and 3 equal rows; 6 equal rectangular panels in row-major reading order. Every panel precisely landscape 16:9. Overall canvas aspect 32:27. Thin straight dividers at x=50% and equal row boundaries; no gutters, margins, labels, text, numerals or inset panels. Wide horizontal compositions with complete subjects, breathing room on both sides and level horizons. Use December coats outside, yukata at the ryokan. Main faces near centre when practical, but spread the large family group across width. Do not replicate the reference's portrait grid. No filming equipment unless explicitly the subject. Present/no-camera scenes illustrate the experience without a person filming. No Fuji at Shirahama, Ito coast, or Atami. Only show Fuji where a scene explicitly requests it.\nDay 2: South Izu Coast — Seafood, White Sand, the Sea. 16:9 · The coast is a horizontal subject: sand, sea and the torii rock stretching across the frame. Spread the 30+ group in three or four rows; step back so nobody touches the edges.\nPANEL 1: Four generations — one frame. Hands detail first (Noctilux), then the one posed group shot of all 30+ on the sand, sea and torii rock behind. Tripod + interval timer. In 16:9, spread into three or four rows arranged like the last trip’s group photo. Composition: Three or four rows: children in front, elders seated, adults behind, arranged like the previous trip photo. Step back with the 35mm; nobody touches the edges.\nPANEL 2: Household portraits — one per family, same spot. Right after the group shot, while everyone is still there: each household steps in for 5 seconds of video, same framing, sea behind. Lock the tripod and don’t move it. Nobody is left out of the keepsake; these become the end credits. Composition: One household centred, full bodies, sea behind. Lock the same framing for every household.\nPANEL 3: Kids, two years on — one portrait each. Each child, 3 seconds, standing straight, looking at the lens, same distance. Repeat exactly on the next family trip — the series is the point. Noctilux at f/2 so the eyes stay sharp. Composition: One child centred, eyes on the upper third; repeat the same camera height and distance.\nPANEL 4: Drone pull-back — family on the sand → the bay. ONLY if registered, the local rules allow it, you stay away from the shrine, and you keep 30 m from strangers. A public beach on a Sunday may rule it out — if in doubt, skip; the S9 shots already carry it. Composition: End frame: family small in the centre, the curve of the beach running across to the sea.\nPANEL 5: Shirahama waves — 60 seconds still. Camera on the sand, nobody talking. The sound bed for the cold open.\nPANEL 6: Kids running from the waves. Osmo low at the waterline. Shoes off, trousers rolled, shrieking at the cold December water. Grandma watching from the dry sand behind them.\nOne coherent view per panel; don't combine close-up hands and group photo: for four generations choose the whole group portrait. For individual kids portrait show exactly ONE child alone. Do not add mountain scenery to coastal scenes.",
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-fa785195-ae9b-48f0-b1e7-52d967e2218a.png",
+      "size": [
+        1366,
+        1151
+      ]
+    },
+    {
+      "file": "day-2-landscape-2-12-v9.png",
+      "day": 2,
+      "start": 12,
+      "count": 5,
+      "grid": [
+        2,
+        3
+      ],
+      "prompt": "Use case: illustration-story. New landscape storyboard contact sheet for a family reunion film. Match reference ONLY for drawing style: monochrome ink outlines and soft gray pencil washes, simplified faceless Asian family, grandmother with white bun, parents and children, warm observational travel keepsake. Recompose from scratch for WIDE 16:9 film. Exactly TWO columns and 3 equal rows; 6 equal rectangular panels in row-major reading order. Every panel precisely landscape 16:9. Overall canvas aspect 32:27. Thin straight dividers at x=50% and equal row boundaries; no gutters, margins, labels, text, numerals or inset panels. Wide horizontal compositions with complete subjects, breathing room on both sides and level horizons. Use December coats outside, yukata at the ryokan. Main faces near centre when practical, but spread the large family group across width. Do not replicate the reference's portrait grid. No filming equipment unless explicitly the subject. Present/no-camera scenes illustrate the experience without a person filming. No Fuji at Shirahama, Ito coast, or Atami. Only show Fuji where a scene explicitly requests it.\nDay 2: South Izu Coast — Seafood, White Sand, the Sea. 16:9 · The coast is a horizontal subject: sand, sea and the torii rock stretching across the frame. Spread the 30+ group in three or four rows; step back so nobody touches the edges.\nPANEL 1: Grandma looking at the sea — from a distance. 90mm from 15 metres away so she doesn’t notice. Hold until she turns away.\nPANEL 2: The sleeping bus — kids asleep in rows on the way back. Insta360 on the ceiling or seat back. The Act II exhale.\nPANEL 3: Grandma’s voice — one question. Before dinner, somewhere quiet in the ryokan. Ask one thing: “What do you remember from our first family trip?” Record 20–30 seconds — you only need the sound. Then the same question to one person from dad’s generation. The only talking in the whole film.\nPANEL 4: The whole-family dinner — everyone in yukata, the toast. The reunion dinner. One wide of the full room from the doorway, then the toast: glasses up, grandma in the centre. If she says a few words, keep rolling. 25fps · 1/50. Composition: Look along the table from its end, grandma in the centre beyond the foreground glasses.\nPANEL 5: After the toast — the rest of the night. Camera in the bag. This dinner is why the family travels together.\nPANEL 6: plain blank white unused cell.\nOne coherent view per panel; don't combine close-up hands and group photo: for four generations choose the whole group portrait. For individual kids portrait show exactly ONE child alone. Do not add mountain scenery to coastal scenes.",
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-b65e857e-7735-45b5-9dd3-185083c38815.png",
+      "size": [
+        1366,
+        1151
+      ],
+      "rowEdges": [
+        0,
+        0.3327541268462207,
+        0.6559513466550826,
+        1
+      ]
+    },
+    {
+      "file": "day-3-landscape-0-0-v9.png",
+      "day": 3,
+      "start": 0,
+      "count": 6,
+      "grid": [
+        2,
+        3
+      ],
+      "prompt": "Use case: illustration-story. New landscape storyboard contact sheet for a family reunion film. Match reference ONLY for drawing style: monochrome ink outlines and soft gray pencil washes, simplified faceless Asian family, grandmother with white bun, parents and children, warm observational travel keepsake. Recompose from scratch for WIDE 16:9 film. Exactly TWO columns and 3 equal rows; 6 equal rectangular panels in row-major reading order. Every panel precisely landscape 16:9. Overall canvas aspect 32:27. Thin straight dividers at x=50% and equal row boundaries; no gutters, margins, labels, text, numerals or inset panels. Wide horizontal compositions with complete subjects, breathing room on both sides and level horizons. Use December coats outside, yukata at the ryokan. Main faces near centre when practical, but spread the large family group across width. Do not replicate the reference's portrait grid. No filming equipment unless explicitly the subject. Present/no-camera scenes illustrate the experience without a person filming. No Fuji at Shirahama, Ito coast, or Atami. Only show Fuji where a scene explicitly requests it.\nDay 3: Shuzenji → Kakitagawa → Mishima Skywalk → Ginza. 16:9 · Follow strong lines across the frame: the bamboo path, the boardwalk over the springs, the Skywalk running toward Fuji. Keep a small family figure in the centre for scale.\nPANEL 1: Kids bowing goodbye to the ryokan staff. 35mm, natural. Japanese staff wave until the bus is out of sight — film that from the back window.\nPANEL 2: Shuzenji — the temple and the Katsura River maples. 35mm. The second chance at red leaves: maples along the river and around the temple. The temple’s special autumn garden opening has usually ended by early December — film from the grounds and the river. No filming inside the hall.\nPANEL 3: Shuzenji bamboo path — walk-with. Osmo at chest height walking with the family through the bamboo. Short and flat — good for grandma.\nPANEL 4: \"Fuji-san!\" — reveal from the coach window. Insta360 on a front side window as the coach heads north to Mishima. Fuji rises straight ahead.\nPANEL 5: Headcount #3 — Kakitagawa car park. The motif again. Kids now count themselves.\nPANEL 6: Kakitagawa — spring water boiling up through the sand. From the viewing deck, 90mm down into the blue pool where Fuji’s snowmelt pushes up through the sand. Then 35mm wide with the kids leaning over the rail.\nOne coherent view per panel; don't combine close-up hands and group photo: for four generations choose the whole group portrait. For individual kids portrait show exactly ONE child alone. Do not add mountain scenery to coastal scenes.",
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-119fa0b1-3034-4a80-b76a-d80641ab7de2.png",
+      "size": [
+        1366,
+        1151
+      ]
+    },
+    {
+      "file": "day-3-landscape-0-6-v9.png",
+      "day": 3,
+      "start": 6,
+      "count": 6,
+      "grid": [
+        2,
+        3
+      ],
+      "prompt": "Use case: illustration-story. New landscape storyboard contact sheet for a family reunion film. Match reference ONLY for drawing style: monochrome ink outlines and soft gray pencil washes, simplified faceless Asian family, grandmother with white bun, parents and children, warm observational travel keepsake. Recompose from scratch for WIDE 16:9 film. Exactly TWO columns and 3 equal rows; 6 equal rectangular panels in row-major reading order. Every panel precisely landscape 16:9. Overall canvas aspect 32:27. Thin straight dividers at x=50% and equal row boundaries; no gutters, margins, labels, text, numerals or inset panels. Wide horizontal compositions with complete subjects, breathing room on both sides and level horizons. Use December coats outside, yukata at the ryokan. Main faces near centre when practical, but spread the large family group across width. Do not replicate the reference's portrait grid. No filming equipment unless explicitly the subject. Present/no-camera scenes illustrate the experience without a person filming. No Fuji at Shirahama, Ito coast, or Atami. Only show Fuji where a scene explicitly requests it.\nDay 3: Shuzenji → Kakitagawa → Mishima Skywalk → Ginza. 16:9 · Follow strong lines across the frame: the bamboo path, the boardwalk over the springs, the Skywalk running toward Fuji. Keep a small family figure in the centre for scale.\nPANEL 1: Kakitagawa spring — 60 seconds still. Running water, birds, the river under the boardwalk. A clean sound bed between the temple and Fuji.\nPANEL 2: Mishima Skywalk — Fuji beside the bridge, scale through a child. 90mm from the start of the bridge, then 35mm low behind grandma. Composition: The bridge running across the frame toward Fuji; child and grandma small in the centre third.\nPANEL 3: Grandma looking at Fuji — from a distance. 90mm from 15 metres away so she doesn’t notice. Hold until she turns away.\nPANEL 4: Fuji in the window at dusk — the Tomei heading east. Insta360 on a left-side window. Fuji slides past as a dark silhouette against an orange sky, then is gone.\nPANEL 5: Coach into Tokyo at night — the coast becomes the city. Insta360 on the window as the expressway lights thicken. The transition into Act III.\nPANEL 6: The empty coach — last look. After everyone gets off in Ginza: one Osmo shot down the empty aisle. The end of \"one bus\".\nOne coherent view per panel; don't combine close-up hands and group photo: for four generations choose the whole group portrait. For individual kids portrait show exactly ONE child alone. Do not add mountain scenery to coastal scenes.",
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-ea89c228-f0ab-4abb-8ccb-5c26a42f2dec.png",
+      "size": [
+        1367,
+        1151
+      ],
+      "rowEdges": [
+        0,
+        0.3640312771503041,
+        0.6629018245004344,
+        1
+      ]
+    },
+    {
+      "file": "day-4-landscape-0-0-v9.png",
+      "day": 4,
+      "start": 0,
+      "count": 6,
+      "grid": [
+        2,
+        3
+      ],
+      "prompt": "Use case: illustration-story. New landscape storyboard contact sheet for a family reunion film. Match reference ONLY for drawing style: monochrome ink outlines and soft gray pencil washes, simplified faceless Asian family, grandmother with white bun, parents and children, warm observational travel keepsake. Recompose from scratch for WIDE 16:9 film. Exactly TWO columns and 3 equal rows; 6 equal rectangular panels in row-major reading order. Every panel precisely landscape 16:9. Overall canvas aspect 32:27. Thin straight dividers at x=50% and equal row boundaries; no gutters, margins, labels, text, numerals or inset panels. Wide horizontal compositions with complete subjects, breathing room on both sides and level horizons. Use December coats outside, yukata at the ryokan. Main faces near centre when practical, but spread the large family group across width. Do not replicate the reference's portrait grid. No filming equipment unless explicitly the subject. Present/no-camera scenes illustrate the experience without a person filming. No Fuji at Shirahama, Ito coast, or Atami. Only show Fuji where a scene explicitly requests it.\nDay 4: Tokyo Disneyland. 16:9 · Let the castle and Christmas tree sit behind the family with room on both sides. Mouse-ear portraits in a row across three generations. Camera-off moments remain camera-off.\nPANEL 1: Gate opening — the crowd moving in. One wide from the entrance plaza. Then put the camera away until you are inside.\nPANEL 2: Your daughter’s first sight of the castle. 35mm, from the side, not the front. Don’t say \"look!\" — let her find it. Composition: Daughter’s profile in the centre third, castle behind her. Keep her reaction readable.\nPANEL 3: Mouse ears across three generations. Osmo — a row of headbands on grandparents, parents and kids. Grandpa in ears is the shot. Composition: Three generations in one row across the frame; every pair of mouse ears visible.\nPANEL 4: Christmas tree + decorations. 35mm. One wide, one detail of ornaments. No more.\nPANEL 5: Disney night — the uncaptured moment. Film the waiting at blue hour. Camera off when the show starts.\nPANEL 6: The night show itself. Watch it. Hold your daughter. The film already has everything it needs.\nOne coherent view per panel; don't combine close-up hands and group photo: for four generations choose the whole group portrait. For individual kids portrait show exactly ONE child alone. Do not add mountain scenery to coastal scenes.",
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-c79742b0-92d1-4a9e-9b53-1176a1453653.png",
+      "size": [
+        1366,
+        1151
+      ]
+    },
+    {
+      "file": "day-5-landscape-0-0-v9.png",
+      "day": 5,
+      "start": 0,
+      "count": 6,
+      "grid": [
+        2,
+        3
+      ],
+      "prompt": "Use case: illustration-story. New landscape storyboard contact sheet for a family reunion film. Match reference ONLY for drawing style: monochrome ink outlines and soft gray pencil washes, simplified faceless Asian family, grandmother with white bun, parents and children, warm observational travel keepsake. Recompose from scratch for WIDE 16:9 film. Exactly TWO columns and 3 equal rows; 6 equal rectangular panels in row-major reading order. Every panel precisely landscape 16:9. Overall canvas aspect 32:27. Thin straight dividers at x=50% and equal row boundaries; no gutters, margins, labels, text, numerals or inset panels. Wide horizontal compositions with complete subjects, breathing room on both sides and level horizons. Use December coats outside, yukata at the ryokan. Main faces near centre when practical, but spread the large family group across width. Do not replicate the reference's portrait grid. No filming equipment unless explicitly the subject. Present/no-camera scenes illustrate the experience without a person filming. No Fuji at Shirahama, Ito coast, or Atami. Only show Fuji where a scene explicitly requests it.\nDay 5: Tokyo Free Day. 16:9 · Use the width of the city: the station facade end to end, the illuminated avenue running into depth, crowds crossing the frame. Keep the dinner unfilmed.\nPANEL 1: Ginza 4-chome crossing — the crowd washing past. Lock-off from the corner, 30 seconds. Your family in the middle of the crowd if you can.\nPANEL 2: Grandma in the depachika food hall. Osmo from the hip. Her face at the wagashi counter.\nPANEL 3: Tokyo Station Marunouchi facade — blue hour. Noctilux on a tripod, ~16:30–17:00. The Leica glow on the red brick and lights. The city signature shot.\nPANEL 4: Marunouchi Naka-dori illumination — champagne-gold trees. Noctilux handheld, wide open. Kids walking under the lit trees.\nPANEL 5: Station concourse — 60 seconds. Announcements, footsteps, train chimes. Tokyo in one sound.\nPANEL 6: The last night all together. Dinner wherever the family ends up. The camera stays in the room.\nOne coherent view per panel; don't combine close-up hands and group photo: for four generations choose the whole group portrait. For individual kids portrait show exactly ONE child alone. Do not add mountain scenery to coastal scenes.",
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-8301e608-6e73-4cb3-87f8-f5175fa3e909.png",
+      "size": [
+        1366,
+        1151
+      ],
+      "rowEdges": [
+        0,
+        0.34057341442224154,
+        0.6672458731537794,
+        1
+      ]
+    },
+    {
+      "file": "day-6-landscape-0-0-v9.png",
+      "day": 6,
+      "start": 0,
+      "count": 5,
+      "grid": [
+        2,
+        3
+      ],
+      "prompt": "Use case: illustration-story. New landscape storyboard contact sheet for a family reunion film. Match reference ONLY for drawing style: monochrome ink outlines and soft gray pencil washes, simplified faceless Asian family, grandmother with white bun, parents and children, warm observational travel keepsake. Recompose from scratch for WIDE 16:9 film. Exactly TWO columns and 3 equal rows; 6 equal rectangular panels in row-major reading order. Every panel precisely landscape 16:9. Overall canvas aspect 32:27. Thin straight dividers at x=50% and equal row boundaries; no gutters, margins, labels, text, numerals or inset panels. Wide horizontal compositions with complete subjects, breathing room on both sides and level horizons. Use December coats outside, yukata at the ryokan. Main faces near centre when practical, but spread the large family group across width. Do not replicate the reference's portrait grid. No filming equipment unless explicitly the subject. Present/no-camera scenes illustrate the experience without a person filming. No Fuji at Shirahama, Ito coast, or Atami. Only show Fuji where a scene explicitly requests it.\nDay 6: Goodbye — The Coach Leaves Without You. 16:9 · Echo D0 with the suitcase line running the length of the lobby. Film the farewell from the pavement along the coach so the waving windows run across the frame.\nPANEL 1: 30+ suitcases in the lobby — the long line. Same angle as the Suvarnabhumi frame on D0 if you can. The trip began with your short line; this is everyone’s. Lock off and let people walk through it. Composition: Shoot along the suitcase rows toward reception. The line should feel longer than D0.\nPANEL 2: Final headcount — the lobby, everyone, one last time. The last time the whole family is in one place. Count here, before anyone boards. \"...31, 32. Everyone.\" The last line of the film is a number.\nPANEL 3: Luggage back into the coach belly. The same lock-off as at Narita on D1, in reverse. Speed it up in post.\nPANEL 4: Closing frame — the coach pulls away, hands at every window. From the pavement, Osmo at chest height. Grandma at her window, the kids pressed to the glass, waving back at you. If grandma is staying on, film over her shoulder as she waves beside you instead. The film ends before the coach turns the corner. Composition: From the pavement along the coach: a waving hand in the near corner, the windows running across the frame. Follow gently as it leaves.\nPANEL 5: Your own last evening — and Haneda. Bags at the hotel, one last walk through Ginza as a household, then a taxi to Haneda T3 for the 00:20 flight. No camera needed. If you want a post-credits shot: your short line of suitcases by the lobby door, the same frame as D0.\nPANEL 6: plain blank white unused cell.\nOne coherent view per panel; don't combine close-up hands and group photo: for four generations choose the whole group portrait. For individual kids portrait show exactly ONE child alone. Do not add mountain scenery to coastal scenes.",
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-c004e03e-7a65-4b2e-88f4-dcb0f01e66f9.png",
+      "size": [
+        1366,
+        1151
+      ]
+    },
+    {
+      "file": "landscape-corrections-v9.png",
+      "grid": [
+        2,
+        3
+      ],
+      "count": 6,
+      "prompt": "Use case: illustration-story. Create six landscape 16:9 storyboard sketches, in exactly 2 columns x 3 equal rows, total sheet aspect 32:27. Thin straight black dividers at x=50%, y=1/3 and 2/3. Same reference ink/pencil gray washes, simplified Asian family, faceless except mouth where needed. Each cell is a single coherent WIDE shot, no insets, no text. Strict row-major scenes: (1) First FULL headcount after Narita reunion: extreme close foreground of an adult's mouth mid-count and pointing index finger; 30+ relatives with grandmother and children loosely clustered out of focus across terminal background. NOT a posed group photo, nobody poses for lens. (2) Mt Komuro chairlift ascending grassy hill, seen from behind: a line of small individual open chairs, one adult occupant per chair, staggered into depth; NO wide bench seats, no family seated together. (3) Child's feet dangling: close shot of small shoes dangling above grassy slope from a small chairlift, with supporting adult's arm partially visible beside child; frame focuses feet and ground, NOT a wide bench full of people. (4) Shirahama scenic establishing view: white sand across foreground, surf in middle, coastal rock with torii at right, level open ocean horizon. Three tiny people walking along waterline, NO posed group, NO mountain, NO Fuji. (5) FINAL full headcount in Ginza hotel lobby: extreme close foreground of adult's speaking mouth and pointing finger with large informal crowd and rows of luggage softly blurred behind. NOT a group portrait, no peace-sign poses. (6) User's own last Ginza evening: ONLY father, mother, two children walking along city shopfronts at night, taxi near curb. NO grandma, no other relative, no airport blended into street. Warm family keepsake feeling; neutral grayscale with optional faint night light wash.",
+      "overrides": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-1b313196-881a-49b7-8785-9b39f47de910.png",
+      "size": [
+        1366,
+        1151
+      ]
+    },
+    {
+      "file": "landscape-evening-corrections-v9.png",
+      "grid": [
+        1,
+        2
+      ],
+      "count": 2,
+      "prompt": "Use case: illustration-story. Exactly TWO landscape 16:9 storyboard panels stacked vertically, one column two rows, overall sheet aspect 8:9, thin horizontal divider precisely at 50%. Fine black ink outlines, gray pencil wash, understated faceless Asian family drawings. No text, no labels, no inset images. TOP: last family dinner in TOKYO, casual urban restaurant, grandparents parents and children around a table sharing ordinary food and chatting. EVERYONE wears casual modern sweaters/shirts, absolutely NO yukata, kimono or robes. Cozy ordinary Tokyo restaurant, not a ryokan or tatami room. No camera. BOTTOM: quiet optional post-credits shot: exactly FOUR upright rolling suitcases in a short horizontal row beside glass door of modern Ginza hotel lobby at night, city lights outside. NO people at all, no human reflections, no grandmother, no airport. Small intimate ending recalling household departure. Both scenes composed wide across the full 16:9 panel. Use reference for drawing texture only, NOT reference people or settings.",
+      "overrides": [
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "source": "/Users/bunditsn/.codex/generated_images/01a175ef-6825-7311-bd9e-58c4661c8c19/exec-70586bac-41dd-4c07-9a86-ce5a60c49768.png",
+      "size": [
+        1173,
+        1341
+      ]
+    },
+    {
+      "file": "notes-3dec-corrections-color-v14.png",
+      "grid": [
+        2,
+        4
+      ],
+      "size": [
+        1184,
+        1332
+      ],
+      "sheetIndex": 18,
+      "count": 7,
+      "prompt": "Draw one new production storyboard contact sheet for the Japan trip, exactly 2 equal columns by 4 equal rows, total canvas width:height 8:9, so each tile is landscape 16:9. Full bleed scenes meeting at the exact center and quarter heights, no outer margins, minimal thin straight charcoal dividers, no words or labels. The eighth tile (bottom right) is entirely empty off-white. Keep camera compositions independent. Style reference is the existing v13 anime storyboard beach sheet previously displayed: clean thin variable dark pencil-ink outlines, faceless oval skin or white surfaces with absolutely no facial marks, natural proportions, fine crosshatching and mottled transparent watercolor on lightly textured white paper, cool slate and muted blues with soft warm accents and gray shadows, detailed descriptive backgrounds and crisp edges. Every person in every scene has a completely blank face, no eyes, nose marks, eyebrows, mouths, facial details. All actions are candid. No drones, no counting or pointing gestures, no microphones or interview staging, no tennis racket.\nTile 1, top left: a condo at dusk with blue-violet evening at the window and warm light inside. Exactly three characters: father, mother and their only child, a seven-year-old girl. The girl in casual clothes kneels in the foreground, visibly pulling the zipper tab along the seam of a closed wheeled suitcase. Her discarded school uniform (blouse and pleated skirt) and a school backpack are clearly separate objects lying on the floor. Parents visible naturally in the background.\nTile 2, top right: Suvarnabhumi departures hall at night, tall steel trusses and dark glass, airport lighting and suitcases. Exactly SIX individuals, distinguishable with space between silhouettes: one father, one mother, their only child a seven-year-old girl, an aunt, a man, and a young adult woman. Five adults and one child, casually clustered beside their bags, one person glances sideways, hands relaxed or holding luggage. No bystanders. Ensure exactly six distinct heads.\nTile 3, second row left: morning outside Hotel Nikko Narita. Three-quarter side view of a full-size coach showing both an open belly compartment with suitcases being loaded and the front entry steps where travelers of mixed ages, including a child and an older adult, are climbing aboard through a partially closing door. Morning light and muted landscaping.\nTile 4, second row right: Izu Shirahama, 35mm wide shot from standing height on the white sand at the waterline, long receding white-sand beach and luminous turquoise sea. Small red torii on a rock in the distance. A few family members including a grandma, adults and kids walking casually across the frame along the waterline. A low ground-level horizon, no birds-eye view.\nTile 5, third row left: evening in a ryokan tatami room with shoji, gray-haired grandma in relaxed conversation among family sitting around a low table with tea. Everyone in candid side views or three-quarter views, the grandma's face blank like everyone else's, effortless social moment. A small compact camera set down on the far edge of the low table in the background, lens facing sideways away from grandma.\nTile 6, third row right: small Kakitagawa park car park with trees, a waiting coach. Parents and their children moving back toward the bus in several clearly separated family clusters, one parent holding a child's hand. Natural gestures, hands down.\nTile 7, bottom left: very wide interior Ginza hotel lobby view of one extended family of at least 32 distinct visible figures from four generations, elders through small children, loosely spread across the carpeted lobby in conversational groups, with a long irregular line of upright rolling suitcases in front. Blank faces, many people seen from behind or in profile, nobody posing.\nTile 8, bottom right: completely empty unmarked off-white. No lettering in any tile. Precisely even grid.\n\nTile 5 revision: Use case: precise-object-edit. Use the last generated 2 × 4 storyboard contact sheet as the edit reference, and output ONLY its fifth tile (third row left) as a single 16:9 edge-to-edge horizontal artwork, no margin, no label. Keep the original color ink-and-wash aesthetic, clean fine thin charcoal linework, muted warm violet/yellow and blue palette, paper texture, same ryokan evening, composition and candid family around the low tea table. All faces are entirely blank with zero eyes, eyebrows, nose detail or mouth. Keep grandma sitting relaxed and talking naturally to her family. Requested correction: remove the small camera from the windowsill altogether, leaving the sill bare. Make the back right corner of the LOW WOODEN TEA TABLE surface clearly visible and place one small black compact travel camera physically resting on that tabletop on the far right corner beside a ceramic tea cup, with its lens facing sideways to screen right, away from Grandma. It is simply set down and unattended. No microphones, posing or interview. Render a full-bleed 16:9 scene, no outer border.",
+      "overrides": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "source": "~/.codex/generated_images/01a23b50-6dd2-7f32-b125-296eea0c8b50/exec-381f13fb-5cf0-4c8c-9aff-16352ed041d2.png",
+      "revisionSource": "~/.codex/generated_images/01a23b50-6dd2-7f32-b125-296eea0c8b50/exec-00bec93a-ea91-43e6-9598-e466e9dd640f.png"
+    }
+  ],
+  "mapping": [
+    [
+      "land:18:0",
+      "land:0:1",
+      "land:0:2",
+      "land:0:3",
+      "land:18:1",
+      "land:1:1",
+      "land:1:2",
+      "land:1:3"
+    ],
+    [
+      "land:2:0",
+      "land:18:2",
+      "land:2:2",
+      "land:2:3",
+      "land:2:4",
+      "land:2:5",
+      "land:3:0",
+      "land:3:1",
+      "land:3:2",
+      "land:13:1",
+      "land:13:2",
+      "land:3:5",
+      "land:4:0",
+      "land:4:1",
+      "land:4:2",
+      "land:4:3"
+    ],
+    [
+      "land:5:0",
+      "land:5:1",
+      "land:5:2",
+      "land:5:3",
+      "land:13:3",
+      "land:5:5",
+      "land:6:0",
+      "land:18:3",
+      "land:6:2",
+      "land:6:3",
+      "land:6:4",
+      "land:6:5",
+      "land:7:0",
+      "land:7:1",
+      "land:18:4",
+      "land:7:3",
+      "land:7:4"
+    ],
+    [
+      "land:8:0",
+      "land:8:1",
+      "land:8:2",
+      "land:8:3",
+      "land:8:4",
+      "land:18:5",
+      "land:9:0",
+      "land:9:1",
+      "land:9:2",
+      "land:9:3",
+      "land:9:4",
+      "land:9:5"
+    ],
+    [
+      "land:10:0",
+      "land:10:1",
+      "land:10:2",
+      "land:10:3",
+      "land:10:4",
+      "land:10:5"
+    ],
+    [
+      "land:11:0",
+      "land:11:1",
+      "land:11:2",
+      "land:11:3",
+      "land:11:4",
+      "land:14:0"
+    ],
+    [
+      "land:12:0",
+      "land:18:6",
+      "land:12:2",
+      "land:12:3",
+      "land:14:1"
+    ]
+  ],
+  "review": "All 70 shots resketched for landscape; two correction sheets supersede reviewed mismatches. Original assets preserved."
+}
